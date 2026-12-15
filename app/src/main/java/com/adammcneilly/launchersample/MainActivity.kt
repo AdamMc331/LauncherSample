@@ -35,7 +35,9 @@ data class App(
     val icon: Drawable,
 )
 
-private fun getInstalledApps(context: Context): List<App> {
+private fun getInstalledApps(
+    context: Context,
+): List<App> {
     val installedApps = context.packageManager.queryIntentActivities(
         Intent(Intent.ACTION_MAIN, null)
             .addCategory(Intent.CATEGORY_LAUNCHER),
