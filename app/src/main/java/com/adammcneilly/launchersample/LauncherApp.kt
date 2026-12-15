@@ -1,7 +1,7 @@
-package template
+package com.adammcneilly.launchersample
 
 import android.app.Application
 import dagger.hilt.android.HiltAndroidApp
 
 @HiltAndroidApp
-class TemplateApp : Application()
+class LauncherApp : Application()
