@@ -1,3 +1,5 @@
+@file:Suppress("UnusedPrivateMember")
+
 package com.adammcneilly.launchersample
 
 import android.content.Context
@@ -21,10 +23,11 @@ class MainActivity : ComponentActivity() {
         setContent {
             enableEdgeToEdge()
 
-            AppDrawer(
-                apps = apps,
-                onAppClick = { },
-            )
+            HomeScreen()
+//            AppDrawer(
+//                apps = apps,
+//                onAppClick = { },
+//            )
         }
     }
 }
