@@ -5,7 +5,6 @@ import org.jmailen.gradle.kotlinter.tasks.LintTask
 
 plugins {
     alias(libs.plugins.android.application).apply(false)
-    alias(libs.plugins.cash.paparazzi).apply(false)
     alias(libs.plugins.compose.compiler).apply(false)
     alias(libs.plugins.detekt).apply(true) // Needs to be applied at the root, unlike others.
     alias(libs.plugins.google.dagger.hilt).apply(false)
@@ -15,7 +14,6 @@ plugins {
 }
 
 apply(from = "buildscripts/githooks.gradle")
-apply(from = "buildscripts/setup.gradle")
 
 subprojects {
     apply(plugin = "io.gitlab.arturbosch.detekt")
