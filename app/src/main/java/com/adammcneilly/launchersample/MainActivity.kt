@@ -1,3 +1,5 @@
+@file:Suppress("UnusedPrivateMember")
+
 package com.adammcneilly.launchersample
 
 import android.content.Context
@@ -16,7 +18,7 @@ class MainActivity : ComponentActivity() {
     ) {
         super.onCreate(savedInstanceState)
 
-//        val apps = getInstalledApps(this)
+        val apps = getInstalledApps(this)
 
         setContent {
             enableEdgeToEdge()
