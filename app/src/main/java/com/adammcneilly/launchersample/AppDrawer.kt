@@ -63,9 +63,18 @@ private fun getInstalledApps(
         }
 }
 
+private fun launchApp(
+    context: Context,
+    app: App,
+) {
+    val packageManager = context.packageManager
+    val launchIntent = packageManager.getLaunchIntentForPackage(app.packageName) ?: return
+    launchIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    context.startActivity(launchIntent)
+}
+
 @Composable
 fun AppDrawer(
-    onAppClick: (App) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
@@ -93,7 +102,10 @@ fun AppDrawer(
                 verticalArrangement = Arrangement.spacedBy(8.dp),
                 modifier = Modifier
                     .clickable {
-                        onAppClick.invoke(app)
+                        launchApp(
+                            context = context,
+                            app = app,
+                        )
                     },
             ) {
                 Image(
