@@ -1,6 +1,5 @@
 package com.adammcneilly.launchersample
 
-import android.graphics.drawable.Drawable
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -53,7 +52,7 @@ fun AppDrawer(
                 modifier = Modifier
                     .clickable {
                         onAppClick.invoke(app)
-                    }
+                    },
             ) {
                 Image(
                     painter = rememberDrawablePainter(app.icon),
