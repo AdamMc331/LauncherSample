@@ -17,11 +17,13 @@
         <activity
             android:name="com.adammcneilly.launchersample.MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.AppTheme.NoActionBar"
+            android:theme="@style/Theme.SampleLauncher"
+            android:launchMode="singleTask"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
