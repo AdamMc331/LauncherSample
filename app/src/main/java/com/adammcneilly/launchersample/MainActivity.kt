@@ -21,10 +21,11 @@ class MainActivity : ComponentActivity() {
         setContent {
             enableEdgeToEdge()
 
-            AppDrawer(
-                apps = apps,
-                onAppClick = { },
-            )
+            HomeScreen()
+//            AppDrawer(
+//                apps = apps,
+//                onAppClick = { },
+//            )
         }
     }
 }
